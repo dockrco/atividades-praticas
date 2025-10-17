@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Painel do Administrador | Conecta ONG</title>
+  <link rel="stylesheet" href="assets/CSS/">
+</head>
+<!---ESTILO APENAS PARA MOSTRAR A SEMÂNTICA DO CÓDIGO E FACILITAR A VISUALIZAÇÃO-->
+
+  <!-- ARQUIVOS JS E CSS DISPONÍVEIS APENAS NAS PRÓXIMAS FASES-->
+<style>
+* {margin: 0; padding: 0; box-sizing: border-box;}
+body {font-family: Arial, sans-serif, verdana; line-height: 1.5; background: #fff; color: #000; padding: 20px;}
+header {background: #0077b6; color: #fff; padding: 20px; text-align: center;}
+button {padding: 0.7rem;font-size: 1rem;border-radius: 5px;cursor: pointer;border: 1px solid #0077b6;background-color: #0077b6;color: #fff; }
+nav ul {list-style: none; display: flex; gap: 15px; flex-wrap: wrap;}
+nav a {color: #fff; text-decoration: none; font-weight:bold;}
+main {padding: 20px;}
+section {margin-bottom: 30px;}
+section {border: 1px solid #ccc;padding: 15px;margin-bottom: 20px;background-color: #f9f9f9;}
+footer {background: #0077b6;color: #fff;text-align: center;padding: 10px;}
+.btn {display: inline-block; padding: 6px 12px; background-color: #005bbb; color: #fff; border-radius: 4px; text-decoration: none;}
+.btn:focus, .btn:hover {background-color: #004999;}
+input:focus,button:focus {outline: 3px solid #0066aa;outline-offset: 2px;}
+.metricas {display: flex;flex-wrap: wrap;gap: 15px;justify-content: center;}
+.card-metrica {background: #f1f1f1;border-radius: 8px;padding: 15px;text-align: center;min-width: 150px;border: 2px solid #0077b6;}
+.card-metrica h3 {color: #005b96;font-size: 1rem;}
+.card-metrica p {font-weight: bold;font-size: 1.1rem;}
+  </style>
+<body>
+ <!-- BOTÕES DE ACESSIBILIDADE -->
+    <div>
+    <button id="contrasteBtn" aria-pressed="false">Alto contraste</button>
+    <button id="fonteBtn" aria-pressed="false">Aumentar fonte</button>
+   </div>
+ <!-- SKIP LINK -->
+  <a href="#conteudo-principal" class="skip-link">Pular para o conteúdo principal</a>
+  <!--MENU PRINCIPAL-->
+<header role="banner">
+  <h1>Conecta ONG</h1>
+  <div class="menu-toggle" id="mobile-menu" aria-label="Abrir menu de navegação" role="button" tabindex="0">
+    <span class="bar"></span>
+    <span class="bar"></span>
+    <span class="bar"></span>
+  </div>
+  <nav aria-label="Menu principal">
+    <ul class="nav-list">
+      <li><a href="index.html">Início</a></li>
+      <li><a href="projetos.html">Projetos</a></li>
+      <li><a href="voluntarios.html">Voluntariado</a></li>
+      <li><a href="doacoes.html">Doações</a></li>
+      <li><a href="painel.html">Meu Painel</a></li>
+        <li><a href="galeria.html">Galeria</a></li>
+      <li><a href="login.html" class="btn-login">Login</a></li>
+    </ul>
+  </nav>
+</header>
+   <!--PAINEL DE ADMINISTRADOR-->
+<main class="painel-admin" role="main">
+
+  <!-- ÁREA DE LOGIN -->
+  <div class="login-box" id="loginArea" role="region" aria-labelledby="loginTitulo">
+    <div class="login-info">
+      <strong id="loginTitulo">Painel Administrativo</strong>
+      <p>Acesse com sua conta de administrador para gerenciar a ONG.</p>
+    </div>
+    <form id="loginForm" class="login-form" aria-describedby="loginDescricao">
+      <label for="usuario">Usuário</label>
+      <input type="text" id="usuario" placeholder="Usuário" required aria-required="true">
+
+      <label for="senha">Senha</label>
+      <input type="password" id="senha" placeholder="Senha" required aria-required="true">
+
+      <button type="submit">Entrar</button>
+    </form>
+  </div>
+
+  <!-- CONTEÚDO PRINCIPAL-->
+  <div id="adminContent" class="admin-content disabled" role="region" aria-label="Conteúdo administrativo">
+
+    <section class="metricas" role="region" aria-label="Métricas gerais do painel">
+      <div class="card-metrica">
+        <h3>Projetos Ativos</h3>
+        <p id="numProjetos">4</p>
+      </div>
+      <div class="card-metrica">
+        <h3>Voluntários</h3>
+        <p id="numVoluntarios">95</p>
+      </div>
+      <div class="card-metrica">
+        <h3>Doações Recebidas</h3>
+        <p id="numDoacoes">R$ 1.750,00</p>
+      </div>
+    </section>
+     <!-- MÉTRICAS DA GALERIA -->
+    <section class="metricas" role="region" aria-label="Métricas da galeria multimídia">
+      <div class="card-metrica">
+        <h3>Imagens</h3>
+        <p id="numImagens">4</p>
+      </div>
+      <div class="card-metrica">
+        <h3>Vídeos</h3>
+        <p id="numVideos">2</p>
+      </div>
+      <div class="card-metrica">
+        <h3>Áudios</h3>
+        <p id="numAudios">1</p>
+      </div>
+      <div class="card-metrica">
+        <h3>Total de Mídias</h3>
+        <p id="numTotalMidias">7</p>
+      </div>
+    </section>
+     <!--CADASTRO DE PROJETO-->
+    <section class="cadastro-projeto" role="region" aria-labelledby="tituloCadastroProjeto">
+      <h3 id="tituloCadastroProjeto">Cadastrar Novo Projeto</h3>
+      <form id="form-projeto" aria-describedby="msgProjeto">
+        <label for="nomeProjeto">Nome do projeto:</label>
+        <input type="text" id="nomeProjeto" required aria-required="true">
+
+        <label for="descricaoProjeto">Descrição:</label>
+        <textarea id="descricaoProjeto" rows="3" required aria-required="true"></textarea>
+
+        <label for="categoriaProjeto">Categoria:</label>
+        <select id="categoriaProjeto" required aria-required="true">
+          <option value="">Selecione</option>
+          <option value="educacao">Educação</option>
+          <option value="meio-ambiente">Meio Ambiente</option>
+          <option value="saude">Saúde</option>
+          <option value="assistencia-social">Assistência Social</option>
+        </select>
+
+        <button type="submit" class="btn">Cadastrar Projeto</button>
+      </form>
+
+      <div id="msgProjeto" class="mensagem-sucesso" style="display:none;" role="status" aria-live="polite">
+        Projeto cadastrado com sucesso!
+      </div>
+    </section>
+
+    <section class="lista-projetos" role="region" aria-labelledby="tituloListaProjetos">
+      <h3 id="tituloListaProjetos">Projetos Cadastrados</h3>
+      <ul id="listaProjetos">
+        <li><strong>Educar para o Futuro</strong> — Categoria: Educação</li>
+        <li><strong>Recicla Cidade</strong> — Categoria: Meio Ambiente</li>
+        <li><strong>Saúde na Comunidade</strong> — Categoria: Saúde</li>
+      </ul>
+    </section>
+  </div>
+
+</main>
+<!--RODAPÉ-->
+<footer role="contentinfo">
+  <p>&copy; 2025 Conecta ONG  — Todos os direitos reservados.</p>
+</footer>
+  <script>
+     const contrasteBtn = document.getElementById('contrasteBtn');
+    const fonteBtn = document.getElementById('fonteBtn');
+
+    contrasteBtn.addEventListener('click', () => {
+      document.body.classList.toggle('alto-contraste');
+      contrasteBtn.setAttribute('aria-pressed', document.body.classList.contains('alto-contraste'));
+    });
+
+    fonteBtn.addEventListener('click', () => {
+      const tamanhoAtual = parseFloat(getComputedStyle(document.body).fontSize);
+      document.body.style.fontSize = (tamanhoAtual >= 20 ? 16 : tamanhoAtual + 2) + 'px';
+    });
+
+      // Atualiza estado para leitores de tela
+  this.setAttribute("aria-pressed", isAtivo);
+
+  // Salva a preferência do usuário (opcional)
+  localStorage.setItem("altoContraste", isAtivo);
+
+
+// Mantém a preferência salva
+if (localStorage.getItem("altoContraste") === "true") 
+  document.body.classList.add("alto-contraste");
+  document.getElementById("btnContraste").setAttribute("aria-pressed", "true");
+  </script>
+</body>
+</html>

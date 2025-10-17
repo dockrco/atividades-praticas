@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Voluntariado | Conecta ONG</title>
+  <link rel="stylesheet" href="assets/CSS/">
+
+  <!---ESTILO APENAS PARA MOSTRAR A SEMÂNTICA DO CÓDIGO E FACILITAR A VISUALIZAÇÃO-->
+
+  <!-- ARQUIVOS JS E CSS DISPONÍVEIS APENAS NAS PRÓXIMAS FASES-->
+ <style>
+* {margin: 0; padding: 0; box-sizing: border-box;}
+body {font-family: Arial, sans-serif, verdana; line-height: 1.5; background: #fff; color: #000; padding: 20px;}
+header {background: #0077b6; color: #fff; padding: 20px; text-align: center;}
+button {padding: 0.7rem;font-size: 1rem;border-radius: 5px;cursor: pointer;border: 1px solid #0077b6;background-color: #0077b6;color: #fff; }
+nav ul {list-style: none; display: flex; gap: 15px; flex-wrap: wrap;}
+nav a {color: #fff; text-decoration: none; font-weight:bold;}
+main {padding: 20px;}
+fieldset {border: 1px solid #ccc;padding: 15px;margin-bottom: 20px;}
+legend {font-weight: bold;padding: 0 5px;}
+label {display: block;margin-bottom: 10px;}
+input, select, textarea {width: 100%;padding: 8px;margin-top: 5px;}
+section {border: 1px solid #ccc;padding: 15px;margin-bottom: 20px;background-color: #f9f9f9;}
+footer {background-color: #0077b6;color: #fff;text-align: center;padding: 15px;margin-top: 20px;}
+input:focus,button:focus {outline: 3px solid #0066aa;outline-offset: 2px;}
+.btn {display: inline-block; padding: 6px 12px; background-color: #005bbb; color: #fff; border-radius: 4px; text-decoration: none;}
+.btn:focus, .btn:hover {background-color: #004999;}
+.checkbox-item input[type="checkbox"] { width: auto; }
+
+</style>
+</head>
+<body>
+  <div>
+    <button id="contrasteBtn" aria-pressed="false">Alto contraste</button>
+    <button id="fonteBtn" aria-pressed="false">Aumentar fonte</button>
+   </div>
+   <!-- SKIP LINK -->
+  <a href="#conteudo-principal" class="skip-link">Pular para o conteúdo principal</a>
+ <!-- MENU PRINCIPAL -->
+  <header>
+    <h1>Conecta ONG</h1>
+  </div>
+    <nav>
+       <ul class="nav-list">
+      <li><a href="index.html">Início</a></li>
+      <li><a href="projetos.html">Projetos</a></li>
+      <li><a href="voluntarios.html">Voluntariado</a></li>
+      <li><a href="doacoes.html">Doações</a></li>
+      <li><a href="painel.html">Meu Painel</a></li>
+        <li><a href="galeria.html">Galeria</a></li>
+      <li><a href="login.html" class="btn-login">Login</a></li>
+    </nav>
+  </header>
+  <!-- CONTEÚDO PRINCIPAL -->
+  <main>
+    <section class="titulo-pagina">
+      <h2>Oportunidades de Voluntariado</h2>
+      <p>Encontre projetos que precisam da sua ajuda e faça a diferença na comunidade.</p>
+    </section>
+  <!-- SEÇÃO DE VOLUNTARIADO -->
+    <section class="lista-voluntarios">
+      <div class="voluntario">
+        <h3>Recicla Cidade</h3>
+        <p>Participe de ações de coleta seletiva e educação ambiental em bairros locais.</p>
+        <span class="categoria">Meio Ambiente</span>
+        <button class="btn tentar-inscricao">Inscreva-se</button>
+      </div>
+
+      <div class="voluntario">
+        <h3>Educar para o Futuro</h3>
+        <p>Auxilie crianças com reforço escolar e atividades educativas em comunidades vulneráveis.</p>
+        <span class="categoria">Educação</span>
+        <button class="btn tentar-inscricao">Inscreva-se</button>
+      </div>
+
+      <div class="voluntario">
+        <h3>Alimenta Esperança</h3>
+        <p>Ajude na arrecadação e distribuição de alimentos para famílias carentes.</p>
+        <span class="categoria">Assistência Social</span>
+        <button class="btn tentar-inscricao">Inscreva-se</button>
+      </div>
+
+       <div class="voluntario">
+    <h3>Saúde na Comunidade</h3>
+    <p>Participe de atendimentos médicos voluntários e campanhas de prevenção de doenças.</p>
+    <span class="categoria">Saúde</span>
+    <button class="btn tentar-inscricao">Inscreva-se</button>
+  </div>
+    </section>
+    <!-- FORMULÁRIO DE INSCRIÇÃO -->
+ <section id="formulario-inscricao" class="formulario-voluntario">
+  <h2>Inscrição de Voluntário</h2>
+  <p class="mensagem-ajuda">Preencha o formulário abaixo e faça parte de projetos que transformam vidas. Sua ajuda faz a diferença!</p>
+ <section id="formulario-inscricao" class="formulario-voluntario" aria-labelledby="titulo-formulario">
+  <h2 id="titulo-formulario">Inscrição de Voluntário</h2>
+  <p class="mensagem-ajuda" id="form-ajuda">
+    Preencha o formulário abaixo e faça parte de projetos que transformam vidas. Campos com <span aria-hidden="true">*</span> são obrigatórios.
+  </p>
+<form id="form-voluntario" aria-describedby="form-ajuda">
+    <!-- DADOS PESSOAIS -->
+    <fieldset>
+      <legend>Dados Pessoais</legend>
+
+      <label for="nome">Nome completo <span aria-hidden="true">*</span></label>
+      <input type="text" id="nome" name="nome" placeholder="Digite seu Nome Completo" minlength="2" maxlength="50" required aria-required="true">
+
+      <label for="email">Email <span aria-hidden="true">*</span></label>
+      <input type="email" id="email" name="email" placeholder="exemplo@gmail.com" required aria-required="true">
+
+      <label for="telefone">Telefone/WhatsApp <span aria-hidden="true">*</span></label>
+      <input type="tel" id="telefone" name="telefone" placeholder="(00) 00000-0000"
+             pattern="\(\d{2}\) \d{4,5}-\d{4}" title="Digite no formato (00) 00000-0000" required aria-required="true">
+
+      <label for="cpf">CPF <span aria-hidden="true">*</span></label>
+      <input type="text" id="cpf" name="cpf" placeholder="000.000.000-00" pattern="\d{11}" title="Digite 11 números, ex: 12345678901" maxlength="11" required aria-required="true">
+
+      <label for="data-nascimento">Data de Nascimento <span aria-hidden="true">*</span></label>
+      <input type="date" id="data-nascimento" name="nascimento" required min="1930-01-01" max="2007-12-31" aria-required="true">
+
+      <label for="genero">Gênero <span aria-hidden="true">*</span></label>
+      <select id="genero" name="genero" required aria-required="true">
+        <option value="">Selecione uma opção</option>
+        <option value="feminino">Feminino</option>
+        <option value="masculino">Masculino</option>
+        <option value="nao-binario">Não-binário</option>
+        <option value="prefiro-nao-informar">Prefiro não informar</option>
+      </select>
+    </fieldset>
+
+    <!-- ENDEREÇO -->
+    <fieldset>
+      <legend>Endereço</legend>
+
+      <label for="cep">CEP <span aria-hidden="true">*</span></label>
+      <input type="text" id="cep" name="cep" pattern="[0-9]{5}-[0-9]{3}" placeholder="00000-000" required aria-required="true">
+
+      <label for="endereco">Endereço <span aria-hidden="true">*</span></label>
+      <input type="text" id="endereco" name="endereco" maxlength="200" placeholder="Digite sua Rua, Número e Complemento" required aria-required="true">
+
+      <label for="bairro">Bairro <span aria-hidden="true">*</span></label>
+      <input type="text" id="bairro" name="bairro" placeholder="Digite seu bairro" required aria-required="true">
+
+      <label for="cidade">Cidade <span aria-hidden="true">*</span></label>
+      <input type="text" id="cidade" name="cidade" placeholder="Digite sua cidade" required aria-required="true">
+
+      <label for="estado">Estado <span aria-hidden="true">*</span></label>
+      <select id="estado" name="estado" required aria-required="true">
+        <option value="">Selecione</option>
+        <option value="AC">AC</option>
+        <option value="AL">AL</option>
+        <option value="AP">AP</option>
+        <option value="AM">AM</option>
+        <option value="BA">BA</option>
+        <option value="CE">CE</option>
+        <option value="DF">DF</option>
+        <option value="ES">ES</option>
+        <option value="GO">GO</option>
+        <option value="MA">MA</option>
+        <option value="MT">MT</option>
+        <option value="MS">MS</option>
+        <option value="MG">MG</option>
+        <option value="PA">PA</option>
+        <option value="PB">PB</option>
+        <option value="PR">PR</option>
+        <option value="PE">PE</option>
+        <option value="PI">PI</option>
+        <option value="RJ">RJ</option>
+        <option value="RN">RN</option>
+        <option value="RS">RS</option>
+        <option value="RO">RO</option>
+        <option value="RR">RR</option>
+        <option value="SC">SC</option>
+        <option value="SP">SP</option>
+        <option value="SE">SE</option>
+        <option value="TO">TO</option>
+      </select>
+    </fieldset>
+
+    <!-- FORMAÇÃO -->
+    <fieldset>
+      <legend>Formação</legend>
+
+      <label for="escolaridade">Escolaridade <span  required aria-hidden="true">*</span></label>
+      <select id="escolaridade" name="escolaridade" required aria-required="true">
+        <option value="">Selecione sua escolaridade</option>
+        <option value="fundamental-incompleto">Ensino Fundamental Incompleto</option>
+        <option value="fundamental-completo">Ensino Fundamental Completo</option>
+        <option value="medio-incompleto">Ensino Médio Incompleto</option>
+        <option value="medio-completo">Ensino Médio Completo</option>
+        <option value="tecnico">Curso Técnico</option>
+        <option value="superior-incompleto">Ensino Superior Incompleto</option>
+        <option value="superior-completo">Ensino Superior Completo</option>
+        <option value="pos-graduacao">Pós-graduação</option>
+        <option value="mestrado">Mestrado</option>
+        <option value="doutorado">Doutorado</option>
+      </select>
+
+      <label for="profissao">Profissão/Área de Atuação<span required aria-hidden="true">*</span></label>
+      <input type="text" id="profissao" name="profissao" maxlength="100" placeholder="Digite sua Profissão/Área de atuação">
+
+      <label for="experiencia-voluntariado">Experiência prévia como voluntário</label>
+      <textarea id="experiencia-voluntariado" name="experiencia-voluntariado" rows="4" maxlength="500"></textarea>
+    </fieldset>
+
+    <!-- ÁREAS DE INTERESSE E HABILIDADES -->
+    <fieldset>
+      <legend>Áreas de Interesse e Habilidades</legend>
+       <label for="area-de-interesse">Qual é a sua área de interesse? (Máximo: 3 opções) <span required aria-hidden="true"></span></label>
+      <label for="interesse1">Opção 1 <span aria-hidden="true">*</span></label>
+      <select id="interesse1" name="interesse1" required aria-required="true">
+        <option value="">Selecione sua área de interesse</option>
+        <option value="saude">Saúde</option>
+        <option value="meio-ambiente">Sustentabilidade e Meio Ambiente</option>
+        <option value="assistencia-social">Assistência Social</option>
+        <option value="educacao">Educação e Alfabetização</option>
+      </select>
+
+      <label for="interesse2">Opção 2</label>
+      <select id="interesse2" name="interesse2">
+        <option value="">Selecione sua área de interesse</option>
+        <option value="saude">Saúde</option>
+        <option value="meio-ambiente">Sustentabilidade e Meio Ambiente</option>
+        <option value="assistencia-social">Assistência Social</option>
+        <option value="educacao">Educação e Alfabetização</option>
+      </select>
+
+      <label for="interesse3">Opção 3</label>
+      <select id="interesse3" name="interesse3">
+        <option value="">Selecione sua área de interesse</option>
+        <option value="saude">Saúde</option>
+        <option value="meio-ambiente">Sustentabilidade e Meio Ambiente</option>
+        <option value="assistencia-social">Assistência Social</option>
+        <option value="educacao">Educação e Alfabetização</option>
+      </select>
+
+      <label for="habilidades">Alguma habilidade especial?</label>
+      <textarea id="habilidades" name="habilidades" rows="3" maxlength="300" placeholder="Ex: fluência em algum idioma, conhecimento em informática, experiência com crianças/idosos..."></textarea>
+    </fieldset>
+
+    <!-- DISPONIBILIDADE -->
+    <fieldset>
+      <legend>Disponibilidade</legend>
+
+      <label for="frequencia">Frequência de disponibilidade:</label>
+      <select id="frequencia" name="frequencia">
+        <option value="">Selecione sua disponibilidade<span required aria-hidden="true"></span></option>
+        <option value="1-2">1 a 2 dias da semana</option>
+        <option value="3-4">3 a 4 dias da semana</option>
+        <option value="5-6">5 a 6 dias da semana</option>
+        <option value="todos">Todos os dias</option>
+      </select>
+
+      <label for="dias">Quais dias você está disponível?<span required aria-hidden="true">*</span></label>
+      <select id="horas-semana" name="horas-semana">
+        <option value="">Selecione sua disponibilidade</option>
+        <option value="2-4">2 a 4 horas</option>
+        <option value="4-8">4 a 8 horas</option>
+        <option value="8-12">8 a 12 horas</option>
+        <option value="12-20">12 a 20 horas</option>
+        <option value="20+">Mais de 20 horas</option>
+      </select>
+    </fieldset>
+
+    <!-- MOTIVAÇÃO E COMPROMISSO -->
+    <fieldset>
+      <legend>Motivação e Compromisso</legend>
+
+      <label for="motivacao">Por que deseja ser voluntário? <span aria-hidden="true">*</span></label>
+      <textarea id="motivacao" name="motivacao" rows="4" minlength="30" maxlength="500" required aria-required="true"></textarea>
+
+      <label for="tempo-compromisso">Tempo de compromisso <span aria-hidden="true">*</span></label>
+      <select id="tempo-compromisso" name="tempo-compromisso" required aria-required="true">
+        <option value="">Selecione o período</option>
+        <option value="3-meses">3 meses</option>
+        <option value="6-meses">6 meses</option>
+        <option value="1-ano">1 ano</option>
+        <option value="2-anos">2 anos ou mais</option>
+        <option value="indefinido">Tempo indefinido</option>
+      </select>
+    </fieldset>
+
+    <!--- TERMOS E CONDIÇÕES ---->
+    <fieldset>
+    <legend>Termos e Condições</legend>
+
+    <div class="checkbox-item">
+   <label class="lgpd">
+     <input type="checkbox" name="termos" aria-required="true">
+    Autorizo o uso dos meus dados pessoais conforme a Lei Geral de Proteção de Dados (LGPD). <span class="required">*</span>
+  </label>
+  <label>
+  <input type="checkbox" name="termos" required aria-required="true">
+  Aceito os <a href="#">termos e condições <span class="required"></a> <span class="required">*</span>
+  </label>
+  <label class="lgpd">
+  <input type="checkbox" name="termos" required aria-required="true">
+ Comprometo-me a cumprir as regras e horários estabelecidos<span class="required">*</span>
+  </label>
+ </div>
+     
+ <!-- BOTÃO DE INSCRIÇÃO -->
+ <button type="submit" class="btn">Enviar inscrição</button>
+  </form>
+</section>
+</main>
+<footer>
+  <p>&copy; 2025 Conecta ONG — Todos os direitos reservados.  </p>
+</footer>
+
+
+<!-- SCRIPT -->
+<script>
+   //  ====== BOTÕES DE ACESSIBILIDADE ======
+    const contrasteBtn = document.getElementById('contrasteBtn');
+    const fonteBtn = document.getElementById('fonteBtn');
+
+    contrasteBtn.addEventListener('click', () => {
+      document.body.classList.toggle('alto-contraste');
+      contrasteBtn.setAttribute('aria-pressed', document.body.classList.contains('alto-contraste'));
+    });
+
+    fonteBtn.addEventListener('click', () => {
+      const tamanhoAtual = parseFloat(getComputedStyle(document.body).fontSize);
+      document.body.style.fontSize = (tamanhoAtual >= 20 ? 16 : tamanhoAtual + 2) + 'px';
+    });
+
+      // Atualiza estado para leitores de tela
+  this.setAttribute("aria-pressed", isAtivo);
+
+  // Salva a preferência do usuário (opcional)
+  localStorage.setItem("altoContraste", isAtivo);
+
+
+// Mantém a preferência salva
+if (localStorage.getItem("altoContraste") === "true") {
+  document.body.classList.add("alto-contraste");
+  document.getElementById("btnContraste").setAttribute("aria-pressed", "true");
+}
+</script>
+
+</body>
+</html>
