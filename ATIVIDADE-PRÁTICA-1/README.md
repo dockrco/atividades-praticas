@@ -33,10 +33,13 @@ conecta-ong/
 │   └── acessibilidade.css # Alto contraste, aumento de fonte e foco visível
 ├── js/
 │   ├── main.js          # Funcionalidades principais
-│   ├── admin.js         # Controle do painel administrativo
-│   ├── galeria.js       # Interação com fotos, vídeos e métricas
-│   ├── acessibilidade.js # Alternância de contraste e tamanho de fonte
-│   └── lazyload.js      # Implementação de Lazy Loading
+│   ├── projetos.js      # Funcionalidade básica
+│   ├── voluntariado.js  # Funcinalidade básica
+│   ├── doacoes.js       # Simulação de doação e animação das barras de progresso
+│   ├── painel.js         # Controle do painel administrativo e simulação de postagem de projetos e contagem
+│   ├── galeria.js       # Funcionalidade básica
+│   └── acessibilidade.js # Alternância de contraste e tamanho de fonte
+│   
 ├── index.html           # Página inicial
 ├── sobre.html           # Sobre a ONG
 ├── projetos.html        # Projetos sociais

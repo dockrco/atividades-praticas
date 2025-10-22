@@ -139,8 +139,9 @@ input:focus,button:focus {outline: 3px solid #0066aa;outline-offset: 2px;}
 <footer>
   <p>&copy; 2025 Conecta ONG</p>
 </footer>
+<!-- SCRIPT -->
 <script>
-   // Botões de acessibilidade
+   //  ====== BOTÕES DE ACESSIBILIDADE ======
     const contrasteBtn = document.getElementById('contrasteBtn');
     const fonteBtn = document.getElementById('fonteBtn');
 
@@ -153,6 +154,19 @@ input:focus,button:focus {outline: 3px solid #0066aa;outline-offset: 2px;}
       const tamanhoAtual = parseFloat(getComputedStyle(document.body).fontSize);
       document.body.style.fontSize = (tamanhoAtual >= 20 ? 16 : tamanhoAtual + 2) + 'px';
     });
+
+      // Atualiza estado para leitores de tela
+  this.setAttribute("aria-pressed", isAtivo);
+
+  // Salva a preferência do usuário (opcional)
+  localStorage.setItem("altoContraste", isAtivo);
+
+
+// Mantém a preferência salva
+if (localStorage.getItem("altoContraste") === "true") {
+  document.body.classList.add("alto-contraste");
+  document.getElementById("btnContraste").setAttribute("aria-pressed", "true");
+}
 </script>
 </body>
 </html>

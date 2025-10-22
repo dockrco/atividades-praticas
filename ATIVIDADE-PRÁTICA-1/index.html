@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Conecta ONG</title>
-  <link rel="stylesheet" href="assets/CSS/style.css">
+  <link rel="stylesheet" href="">
 
 <!---ESTILO APENAS PARA MOSTRAR A SEMÂNTICA DO CÓDIGO E FACILITAR A VISUALIZAÇÃO-->
 <!-- ARQUIVOS JS E CSS DISPONÍVEIS APENAS NAS PRÓXIMAS FASES-->
@@ -188,7 +188,9 @@
     <!--RODAPÉ-->
   <footer>
     <p>&copy; 2025 Conecta ONG — Todos os direitos reservados. </p>
-    <script>
+  </footer>
+  <!-- SCRIPT -->
+<script>
    //  ====== BOTÕES DE ACESSIBILIDADE ======
     const contrasteBtn = document.getElementById('contrasteBtn');
     const fonteBtn = document.getElementById('fonteBtn');
@@ -203,8 +205,18 @@
       document.body.style.fontSize = (tamanhoAtual >= 20 ? 16 : tamanhoAtual + 2) + 'px';
     });
 
-    </script>
-    <script src="assets/JS/index.js"></script>
-  </footer>
+      // Atualiza estado para leitores de tela
+  this.setAttribute("aria-pressed", isAtivo);
+
+  // Salva a preferência do usuário (opcional)
+  localStorage.setItem("altoContraste", isAtivo);
+
+
+// Mantém a preferência salva
+if (localStorage.getItem("altoContraste") === "true") {
+  document.body.classList.add("alto-contraste");
+  document.getElementById("btnContraste").setAttribute("aria-pressed", "true");
+}
+</script>
 </body>
 </html>
