@@ -5,7 +5,6 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Painel do Administrador | Conecta ONG</title>
   <link rel="stylesheet" href="assets/CSS/">
-</head>
 <!---ESTILO APENAS PARA MOSTRAR A SEMÂNTICA DO CÓDIGO E FACILITAR A VISUALIZAÇÃO-->
 
   <!-- ARQUIVOS JS E CSS DISPONÍVEIS APENAS NAS PRÓXIMAS FASES-->
@@ -27,7 +26,8 @@ input:focus,button:focus {outline: 3px solid #0066aa;outline-offset: 2px;}
 .card-metrica {background: #f1f1f1;border-radius: 8px;padding: 15px;text-align: center;min-width: 150px;border: 2px solid #0077b6;}
 .card-metrica h3 {color: #005b96;font-size: 1rem;}
 .card-metrica p {font-weight: bold;font-size: 1.1rem;}
-  </style>
+</style>
+</head>
 <body>
  <!-- BOTÕES DE ACESSIBILIDADE -->
     <div>
@@ -37,7 +37,7 @@ input:focus,button:focus {outline: 3px solid #0066aa;outline-offset: 2px;}
  <!-- SKIP LINK -->
   <a href="#conteudo-principal" class="skip-link">Pular para o conteúdo principal</a>
   <!--MENU PRINCIPAL-->
-<header role="banner">
+<header>
   <h1>Conecta ONG</h1>
   <div class="menu-toggle" id="mobile-menu" aria-label="Abrir menu de navegação" role="button" tabindex="0">
     <span class="bar"></span>
@@ -57,15 +57,15 @@ input:focus,button:focus {outline: 3px solid #0066aa;outline-offset: 2px;}
   </nav>
 </header>
    <!--PAINEL DE ADMINISTRADOR-->
-<main class="painel-admin" role="main">
+<main class="painel-admin">
 
   <!-- ÁREA DE LOGIN -->
-  <div class="login-box" id="loginArea" role="region" aria-labelledby="loginTitulo">
+  <div class="login-box" id="loginArea" aria-labelledby="loginTitulo">
     <div class="login-info">
       <strong id="loginTitulo">Painel Administrativo</strong>
       <p>Acesse com sua conta de administrador para gerenciar a ONG.</p>
     </div>
-    <form id="loginForm" class="login-form" aria-describedby="loginDescricao">
+    <form id="loginForm" class="login-form" aria-describedby="loginForm">
       <label for="usuario">Usuário</label>
       <input type="text" id="usuario" placeholder="Usuário" required aria-required="true">
 
@@ -79,7 +79,7 @@ input:focus,button:focus {outline: 3px solid #0066aa;outline-offset: 2px;}
   <!-- CONTEÚDO PRINCIPAL-->
   <div id="adminContent" class="admin-content disabled" role="region" aria-label="Conteúdo administrativo">
 
-    <section class="metricas" role="region" aria-label="Métricas gerais do painel">
+    <section class="metricas" aria-label="Métricas gerais do painel">
       <div class="card-metrica">
         <h3>Projetos Ativos</h3>
         <p id="numProjetos">4</p>
@@ -94,7 +94,7 @@ input:focus,button:focus {outline: 3px solid #0066aa;outline-offset: 2px;}
       </div>
     </section>
      <!-- MÉTRICAS DA GALERIA -->
-    <section class="metricas" role="region" aria-label="Métricas da galeria multimídia">
+    <section class="metricas" aria-label="Métricas da galeria multimídia">
       <div class="card-metrica">
         <h3>Imagens</h3>
         <p id="numImagens">4</p>
@@ -113,7 +113,7 @@ input:focus,button:focus {outline: 3px solid #0066aa;outline-offset: 2px;}
       </div>
     </section>
      <!--CADASTRO DE PROJETO-->
-    <section class="cadastro-projeto" role="region" aria-labelledby="tituloCadastroProjeto">
+    <section class="cadastro-projeto" aria-labelledby="tituloCadastroProjeto">
       <h3 id="tituloCadastroProjeto">Cadastrar Novo Projeto</h3>
       <form id="form-projeto" aria-describedby="msgProjeto">
         <label for="nomeProjeto">Nome do projeto:</label>
@@ -139,7 +139,7 @@ input:focus,button:focus {outline: 3px solid #0066aa;outline-offset: 2px;}
       </div>
     </section>
 
-    <section class="lista-projetos" role="region" aria-labelledby="tituloListaProjetos">
+    <section class="lista-projetos" aria-labelledby="tituloListaProjetos">
       <h3 id="tituloListaProjetos">Projetos Cadastrados</h3>
       <ul id="listaProjetos">
         <li><strong>Educar para o Futuro</strong> — Categoria: Educação</li>
@@ -151,7 +151,7 @@ input:focus,button:focus {outline: 3px solid #0066aa;outline-offset: 2px;}
 
 </main>
 <!--RODAPÉ-->
-<footer role="contentinfo">
+<footer>
   <p>&copy; 2025 Conecta ONG  — Todos os direitos reservados.</p>
 </footer>
   <script>

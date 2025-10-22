@@ -40,7 +40,6 @@ input:focus,button:focus {outline: 3px solid #0066aa;outline-offset: 2px;}
  <!-- MENU PRINCIPAL -->
   <header>
     <h1>Conecta ONG</h1>
-  </div>
     <nav>
        <ul class="nav-list">
       <li><a href="index.html">Início</a></li>
@@ -48,8 +47,9 @@ input:focus,button:focus {outline: 3px solid #0066aa;outline-offset: 2px;}
       <li><a href="voluntarios.html">Voluntariado</a></li>
       <li><a href="doacoes.html">Doações</a></li>
       <li><a href="painel.html">Meu Painel</a></li>
-        <li><a href="galeria.html">Galeria</a></li>
+      <li><a href="galeria.html">Galeria</a></li>
       <li><a href="login.html" class="btn-login">Login</a></li>
+    </ul>
     </nav>
   </header>
   <!-- CONTEÚDO PRINCIPAL -->
@@ -90,12 +90,9 @@ input:focus,button:focus {outline: 3px solid #0066aa;outline-offset: 2px;}
     </section>
     <!-- FORMULÁRIO DE INSCRIÇÃO -->
  <section id="formulario-inscricao" class="formulario-voluntario">
-  <h2>Inscrição de Voluntário</h2>
-  <p class="mensagem-ajuda">Preencha o formulário abaixo e faça parte de projetos que transformam vidas. Sua ajuda faz a diferença!</p>
- <section id="formulario-inscricao" class="formulario-voluntario" aria-labelledby="titulo-formulario">
   <h2 id="titulo-formulario">Inscrição de Voluntário</h2>
   <p class="mensagem-ajuda" id="form-ajuda">
-    Preencha o formulário abaixo e faça parte de projetos que transformam vidas. Campos com <span aria-hidden="true">*</span> são obrigatórios.
+  Preencha o formulário abaixo e faça parte de projetos que transformam vidas. Campos com <span aria-hidden="true">*</span> são obrigatórios.
   </p>
 <form id="form-voluntario" aria-describedby="form-ajuda">
     <!-- DADOS PESSOAIS -->
@@ -181,7 +178,7 @@ input:focus,button:focus {outline: 3px solid #0066aa;outline-offset: 2px;}
     <fieldset>
       <legend>Formação</legend>
 
-      <label for="escolaridade">Escolaridade <span  required aria-hidden="true">*</span></label>
+      <label for="escolaridade">Escolaridade <span aria-hidden="true">*</span></label>
       <select id="escolaridade" name="escolaridade" required aria-required="true">
         <option value="">Selecione sua escolaridade</option>
         <option value="fundamental-incompleto">Ensino Fundamental Incompleto</option>
@@ -196,7 +193,7 @@ input:focus,button:focus {outline: 3px solid #0066aa;outline-offset: 2px;}
         <option value="doutorado">Doutorado</option>
       </select>
 
-      <label for="profissao">Profissão/Área de Atuação<span required aria-hidden="true">*</span></label>
+      <label for="profissao">Profissão/Área de Atuação<span aria-hidden="true">*</span></label>
       <input type="text" id="profissao" name="profissao" maxlength="100" placeholder="Digite sua Profissão/Área de atuação">
 
       <label for="experiencia-voluntariado">Experiência prévia como voluntário</label>
@@ -206,9 +203,9 @@ input:focus,button:focus {outline: 3px solid #0066aa;outline-offset: 2px;}
     <!-- ÁREAS DE INTERESSE E HABILIDADES -->
     <fieldset>
       <legend>Áreas de Interesse e Habilidades</legend>
-       <label for="area-de-interesse">Qual é a sua área de interesse? (Máximo: 3 opções) <span required aria-hidden="true"></span></label>
+       <label for="area-de-interesse">Qual é a sua área de interesse? (Máximo: 3 opções) <span aria-hidden="true"></span></label>
       <label for="interesse1">Opção 1 <span aria-hidden="true">*</span></label>
-      <select id="interesse1" name="interesse1" required aria-required="true">
+      <select id="interesse1" name="interesse1" aria-required="true">
         <option value="">Selecione sua área de interesse</option>
         <option value="saude">Saúde</option>
         <option value="meio-ambiente">Sustentabilidade e Meio Ambiente</option>
@@ -241,17 +238,18 @@ input:focus,button:focus {outline: 3px solid #0066aa;outline-offset: 2px;}
     <!-- DISPONIBILIDADE -->
     <fieldset>
       <legend>Disponibilidade</legend>
-
-      <label for="frequencia">Frequência de disponibilidade:</label>
+      <label for="frequencia">Frequência de disponibilidade<span
+          aria-hidden="true">*</span>:</label>
       <select id="frequencia" name="frequencia">
-        <option value="">Selecione sua disponibilidade<span required aria-hidden="true"></span></option>
+        <option value="">Selecione sua disponibilidade</option>
         <option value="1-2">1 a 2 dias da semana</option>
         <option value="3-4">3 a 4 dias da semana</option>
         <option value="5-6">5 a 6 dias da semana</option>
         <option value="todos">Todos os dias</option>
       </select>
 
-      <label for="dias">Quais dias você está disponível?<span required aria-hidden="true">*</span></label>
+      <label for="dias">Quais dias você está disponível?<span
+        aria-hidden="true">*</span></label>
       <select id="horas-semana" name="horas-semana">
         <option value="">Selecione sua disponibilidade</option>
         <option value="2-4">2 a 4 horas</option>
@@ -267,7 +265,7 @@ input:focus,button:focus {outline: 3px solid #0066aa;outline-offset: 2px;}
       <legend>Motivação e Compromisso</legend>
 
       <label for="motivacao">Por que deseja ser voluntário? <span aria-hidden="true">*</span></label>
-      <textarea id="motivacao" name="motivacao" rows="4" minlength="30" maxlength="500" required aria-required="true"></textarea>
+      <textarea id="motivacao" name="motivacao" rows="4" minlength="30" maxlength="500" aria-required="true"></textarea>
 
       <label for="tempo-compromisso">Tempo de compromisso <span aria-hidden="true">*</span></label>
       <select id="tempo-compromisso" name="tempo-compromisso" required aria-required="true">
@@ -280,24 +278,27 @@ input:focus,button:focus {outline: 3px solid #0066aa;outline-offset: 2px;}
       </select>
     </fieldset>
 
-    <!--- TERMOS E CONDIÇÕES ---->
+    <!-- TERMOS E CONDIÇÕES -->
     <fieldset>
     <legend>Termos e Condições</legend>
 
-    <div class="checkbox-item">
+    <div class="checkbox-item"> 
    <label class="lgpd">
      <input type="checkbox" name="termos" aria-required="true">
     Autorizo o uso dos meus dados pessoais conforme a Lei Geral de Proteção de Dados (LGPD). <span class="required">*</span>
-  </label>
+   </label>
   <label>
-  <input type="checkbox" name="termos" required aria-required="true">
-  Aceito os <a href="#">termos e condições <span class="required"></a> <span class="required">*</span>
-  </label>
   <label class="lgpd">
-  <input type="checkbox" name="termos" required aria-required="true">
- Comprometo-me a cumprir as regras e horários estabelecidos<span class="required">*</span>
+  <input type="checkbox" name="termos" aria-required="true">
+ Comprometo-me a cumprir as regras e horários estabelecidos.<span class="required">*</span>
+ </label>
+  <input type="checkbox" name="termos" aria-required="true">
+  Aceito os <a href="#">termos e condições</a><span class="required">.*</span>
+  </div>
   </label>
- </div>
+  </fieldset>
+  </label>
+
      
  <!-- BOTÃO DE INSCRIÇÃO -->
  <button type="submit" class="btn">Enviar inscrição</button>

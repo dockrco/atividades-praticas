@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Galeria Multimídia | Conecta ONG</title>
+  <link rel="stylesheet" href="">
+<body>
+<style>
+* {margin: 0; padding: 0; box-sizing: border-box;}
+body {font-family: Arial, sans-serif, verdana; line-height: 1.5; background: #fff; color: #000; padding: 20px;}
+header {background: #0077b6; color: #fff; padding: 20px; text-align: center;}
+button {padding: 0.7rem;font-size: 1rem;border-radius: 5px;cursor: pointer;border: 1px solid #0077b6;background-color: #0077b6;color: #fff; }
+nav ul {list-style: none; display: flex; gap: 15px; flex-wrap: wrap;}
+nav a {color: #fff; text-decoration: none; font-weight:bold;}
+main {padding: 20px;}
+section {margin-bottom: 30px;}
+main {padding: 20px;}
+section {border: 1px solid #ccc;padding: 15px;margin-bottom: 20px;background-color: #f9f9f9;}
+footer {background-color: #0077b6;color: #fff;text-align: center;padding: 15px;margin-top: 20px;}
+input:focus,button:focus {outline: 3px solid #0066aa;outline-offset: 2px;}
+</style>
+  <!-- MENU MOBILE -->
+  <div class="menu-toggle" id="mobile-menu" aria-label="Abrir menu de navegação" role="button" tabindex="0">
+    <span class="bar"></span>
+    <span class="bar"></span>
+    <span class="bar"></span>
+  </div>
+  <!--  SKIP LINK -->
+  <a href="#conteudo-principal" class="skip-link">Pular para o conteúdo principal</a>
+  <!-- CABEÇALHO -->
+   <header>
+      <!-- BOTÕES DE ACESSIBILIDADE -->
+  <div class="acessibilidade-btns" role="region" aria-label="Ferramentas de acessibilidade">
+    <button id="contrasteBtn" aria-pressed="false"  title="Ativar alto contraste">🌓</button>
+    <button id="fonteBtn" aria-pressed="false"  title="Aumentar Fonte">A+</button>
+  </div>
+    <h1>Conecta ONG</h1>
+    <nav aria-label="Menu principal">
+      <ul class="nav-list">
+        <li><a href="index.html" aria-current="page">Início</a></li>
+        <li><a href="projetos.html">Projetos</a></li>
+        <li><a href="voluntarios.html">Voluntariado</a></li>
+        <li><a href="doacoes.html">Doações</a></li>
+        <li><a href="painel.html">Meu Painel</a></li>
+          <li><a href="galeria.html">Galeria</a></li>
+        <li><a href="login.html" class="btn-login">Login</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- CONTEÚDO PRINCIPAL -->
+  <main id="conteudo-principal">
+
+    <!-- INTRODUÇÃO -->
+    <section aria-labelledby="tituloGaleria">
+      <h2 id="tituloGaleria">Galeria Multimídia</h2>
+      <p>Explore nossas imagens, vídeos e áudios que mostram o impacto das ações da Conecta ONG em todo o Brasil.</p>
+    </section>
+
+    <!-- MÉTRICAS -->
+    <section class="metricas" aria-label="Métricas públicas da Conecta ONG">
+      <div class="card-metrica">
+        <h3>Projetos Ativos</h3>
+        <p>4</p>
+      </div>
+      <div class="card-metrica">
+        <h3>Voluntários</h3>
+        <p>95
+        </p>
+      </div>
+      <div class="card-metrica">
+        <h3>Famílias Atendidas</h3>
+        <p>240</p>
+      </div>
+      <div class="card-metrica">
+        <h3>Doações</h3>
+        <p>R$ 1.750,00</p>
+      </div>
+    </section>
+
+    <!-- GALERIA DE IMAGENS -->
+    <section aria-labelledby="tituloImagens">
+      <h3 id="tituloImagens">Galeria de Fotos</h3>
+      <div class="galeria-grid">
+        <figure>
+          <picture>
+            <source srcset="assets/images/acao1.webp" type="image/webp">
+            <img src="assets/images/acao1.jpg" alt="Voluntários plantando árvores em uma praça" loading="lazy">
+          </picture>
+          <figcaption>Projeto Meio Ambiente</figcaption>
+        </figure>
+
+        <figure>
+          <picture>
+            <source srcset="assets/images/educacao1.webp" type="image/webp">
+            <img src="assets/images/educacao1.jpg" alt="Crianças participando de uma oficina de leitura" loading="lazy">
+          </picture>
+          <figcaption>Projeto Educação para o Futuro</figcaption>
+        </figure>
+
+        <figure>
+          <picture>
+            <source srcset="assets/images/alimentos.webp" type="image/webp">
+            <img src="assets/images/alimentos.jpg" alt="Distribuição de alimentos em comunidade carente" loading="lazy">
+          </picture>
+          <figcaption>Projeto Alimenta Esperança</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- GALERIA DE VÍDEOS -->
+    <section aria-labelledby="tituloVideos">
+      <h3 id="tituloVideos">Vídeos Institucionais</h3>
+      <div class="galeria-grid">
+        <figure>
+          <video controls preload="none" width="320" aria-label="Vídeo sobre a campanha de arrecadação de alimentos">
+            <source src="assets/videos/campanha.mp4" type="video/mp4">
+            <source src="assets/videos/campanha.ogg" type="video/ogg">
+            Seu navegador não suporta vídeos.
+          </video>
+          <figcaption>Campanha Alimenta Esperança</figcaption>
+        </figure>
+
+        <figure>
+          <video controls preload="none" width="320" aria-label="Depoimento de voluntário sobre o projeto de educação">
+            <source src="assets/videos/voluntario.mp4" type="video/mp4" loading="lazy" >
+            Seu navegador não suporta vídeos.
+          </video>
+          <figcaption>Depoimento: Educação e Futuro</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- GALERIA DE ÁUDIOS -->
+    <section aria-labelledby="tituloAudios">
+      <h3 id="tituloAudios">Depoimentos em Áudio</h3>
+      <div class="galeria-grid">
+        <figure>
+          <audio controls preload="none" aria-label="Depoimento em áudio de Maria sobre o projeto Alimenta Esperança">
+            <source src="assets/audio/maria.mp3" type="audio/mpeg">
+            Seu navegador não suporta áudio.
+          </audio>
+          <figcaption>Maria — Beneficiária do Projeto Alimenta Esperança</figcaption>
+        </figure>
+
+        <figure>
+          <audio controls preload="none" aria-label="Depoimento em áudio de João sobre voluntariado">
+            <source src="assets/audio/joao.mp3" type="audio/mpeg" >
+            Seu navegador não suporta áudio.
+          </audio>
+          <figcaption>João — Voluntário da Conecta ONG</figcaption>
+        </figure>
+      </div>
+    </section>
+
+  </main>
+  <footer>
+    <p>&copy; 2025 Conecta ONG — Todos os direitos reservados.</p>
+  </footer>
+
+  <!-- SCRIPT PARA FUTURO SUPORTE A LAZY LOADING COM INTERSECTION OBSERVER -->
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      const imgs = document.querySelectorAll('img[loading="lazy"]');
+      if ('IntersectionObserver' in window) {
+        const observer = new IntersectionObserver(entries => {
+          entries.forEach(entry => {
+            if (entry.isIntersecting) {
+              const img = entry.target;
+              img.src = img.src; // força o carregamento
+              observer.unobserve(img);
+            }
+          });
+        });
+        imgs.forEach(img => observer.observe(img));
+      }
+    });
+       //  ====== BOTÕES DE ACESSIBILIDADE ======
+    const contrasteBtn = document.getElementById('contrasteBtn');
+    const fonteBtn = document.getElementById('fonteBtn');
+
+    contrasteBtn.addEventListener('click', () => {
+      document.body.classList.toggle('alto-contraste');
+      contrasteBtn.setAttribute('aria-pressed', document.body.classList.contains('alto-contraste'));
+    });
+
+    fonteBtn.addEventListener('click', () => {
+      const tamanhoAtual = parseFloat(getComputedStyle(document.body).fontSize);
+      document.body.style.fontSize = (tamanhoAtual >= 20 ? 16 : tamanhoAtual + 2) + 'px';
+    });
+
+      // Atualiza estado para leitores de tela
+  this.setAttribute("aria-pressed", isAtivo);
+
+  // Salva a preferência do usuário (opcional)
+  localStorage.setItem("altoContraste", isAtivo);
+
+
+// Mantém a preferência salva
+if (localStorage.getItem("altoContraste") === "true") {
+  document.body.classList.add("alto-contraste");
+  document.getElementById("btnContraste").setAttribute("aria-pressed", "true");
+}
+</script>
+</body>
+</html>
