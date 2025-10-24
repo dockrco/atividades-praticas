@@ -1,0 +1,343 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #f8f8f8;
+  color: #333;
+  line-height: 1.5;
+} 
+
+/* ===== SKIP LINK ===== */
+.skip-link {
+  position: absolute;
+  top: -100px;
+  left: 10px;
+  background-color: #0077b6;
+  color: #fff;
+  padding: 10px 15px;
+  border-radius: 5px;
+  text-decoration: none;
+  font-weight: bold;
+  z-index: 100;
+  transition: top 0.3s;
+}
+
+.skip-link:focus {
+  top: 10px;
+  outline: 3px solid #fff;
+}
+
+/* ===== BOTÕES DE ACESSIBILIDADE ===== */
+.acessibilidade-btns {
+  position: fixed;
+  top: 10px;
+  left: 10px;
+  display: flex;
+  gap: 5px;
+  z-index: 1000;
+}
+
+.acessibilidade-btns button {
+  background-color: #023e8a;
+  color: #fff;
+  border: none;
+  border-radius: 5px;
+  padding: 4px 8px;
+  font-size: 0.85rem;
+  cursor: pointer;
+  transition: background-color 0.2s ease, transform 0.2s ease;
+}
+
+.acessibilidade-btns button:hover,
+.acessibilidade-btns button:focus {
+  background-color: #007bff;
+  transform: scale(1.05);
+  outline: 2px solid #fff;
+  outline-offset: 2px;
+}
+
+
+/* ===== CABEÇALHO ===== */
+header {
+  background-color: #0077b6;
+  color: white;
+  padding: 30px;
+  text-align: center;
+}
+
+header h1 {
+  font-size: 28px;
+  margin-bottom: 10px;
+}
+
+/* ===== MENU BAR ===== */
+.menu-toggle {
+  display: none;
+  flex-direction: column;
+  cursor: pointer;
+  gap: 5px;
+}
+
+.menu-toggle .bar {
+  height: 3px;
+  width: 25px;
+  background-color: white;
+  border-radius: 2px;
+}
+
+nav ul.nav-list {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+nav ul.nav-list li a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+  padding: 6px 10px;
+  border-radius: 6px;
+  transition: background-color 0.3s;
+}
+
+nav ul.nav-list li a:hover,
+nav ul.nav-list li a:focus,
+nav ul.nav-list li a.ativo {
+  background-color: #0096c7;
+  outline: 3px solid #fff;
+  outline-offset: 2px;
+}
+
+
+/*===== RESPONSIVIDADE DO MENU BAR ===== */
+@media (max-width: 768px) {
+  .menu-toggle {
+    display: flex;
+    position: absolute;
+    top: 20px;
+    right: 20px;
+  }
+
+  nav {
+    position: flex;
+    top: 60px;
+    left: 0;
+    width: 100%;
+    background-color: #0077b6;
+    overflow: hidden;
+    max-height: 0;
+    transition: max-height 0.3s ease-in-out;
+  }
+
+  nav ul.nav-list {
+    flex-direction: column;
+    text-align: center;
+    gap: 0;
+  }
+
+  nav ul.nav-list li {
+    border-bottom: 1px solid rgba(255,255,255,0.2);
+  }
+
+  nav ul.nav-list li a {
+    display: block;
+    padding: 12px 0;
+  }
+
+  nav.active {
+    max-height: 500px; 
+  }
+}
+
+
+nav a {
+  color: white;
+  text-decoration: none;
+  padding: 6px 12px;
+  transition: 0.3s;
+}
+
+nav a:hover {
+  background-color: #0096c7;
+  border-radius: 5px;
+}
+
+/*  ===== BOTÃO DE LOGIN =====  */
+.btn-login {
+  position: flex;
+  top: 20px;
+  right: 20px;
+  background-color: #023e8a;
+  color: white;
+  padding: 6px 12px;
+  border-radius: 6px;
+  text-decoration: none;
+  transition: background 0.3s;
+  font-weight: bold;
+}
+
+.btn-login:hover {
+  background: #0096c7;
+}
+
+@media (max-width: 768px) {
+  nav ul.nav-list li a {
+    display: block;
+    padding: 12px 0;
+  }
+}
+
+
+/* ===== ÍNICIO ===== */
+main {
+  max-width: 900px;
+  margin: 30px auto;
+  padding: 0 15px;
+}
+
+.titulo-pagina {
+  text-align: center;
+  margin: 40px auto 30px;
+  max-width: 800px;
+}
+
+.titulo-pagina h2 {
+  font-size: 24px;
+  color: #0077b6;
+  margin-bottom: 10px;
+}
+
+.titulo-pagina p {
+  color: #555;
+}
+
+/* ===== LISTA DE PROJETOS ===== */
+.lista-projetos {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 25px;
+  max-width: 900px;
+  margin: 0 auto 50px;
+  padding: 0 15px;
+}
+
+.projeto {
+  background-color: white;
+  border-radius: 10px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.projeto:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+}
+
+.projeto img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+}
+
+.projeto-info {
+  padding: 15px 20px;
+  text-align: left;
+}
+
+.projeto-info h3 {
+  color: #0077b6;
+  margin-bottom: 8px;
+}
+
+.projeto-info p {
+  color: #555;
+  margin-bottom: 10px;
+}
+
+.categoria {
+  display: inline-block;
+  background-color: #e0f4ff;
+  color: #0077b6;
+  font-size: 13px;
+  padding: 4px 8px;
+  border-radius: 5px;
+  margin-bottom: 10px;
+}
+
+/* ===== BOTÃO DOS CARDS ===== */
+.projeto-info .btn {
+  display: inline-block;
+  margin-top: 8px;
+  background-color: #0077b6;
+  color: white;
+  text-decoration: none;
+  padding: 8px 16px;
+  border-radius: 6px;
+  transition: 0.3s;
+}
+
+.projeto-info .btn:hover {
+  background-color: #0096c7;
+}
+
+nav a.ativo {
+  background-color: #0096c7;
+  border-radius: 5px;
+}
+
+/*===== RESPONSIVIDADE =====*/
+@media (max-width: 600px) {
+  .titulo-pagina h2 {
+    font-size: 20px;
+  }
+
+  .projeto-info {
+    padding: 12px;
+  }
+
+  .projeto-info h3 {
+    font-size: 18px;
+  }
+}
+
+
+/* ===== RODAPÉ ===== */
+footer {
+  background-color: #0077b6;
+  color: white;
+  text-align: center;
+  padding: 15px;
+  font-size: 14px;
+}
+
+/* ===== RESPONSIVIDADE DO BOTÃO DE LOGIN ===== */
+@media (max-width: 768px) {
+  .btn-login {
+    top: 15px;
+    right: 15px;
+    padding: 8px 14px;
+    font-size: 0.9rem;
+  }
+}
+
+/*===== RESPONSIVIDADE MOBILE =====*/
+@media (max-width: 480px) {
+  .btn-login {
+    position: flex; 
+    top: 10px;
+    right: 10px;
+    padding: 7px 12px;
+    font-size: 0.85rem;
+  }
+}
+
+
+
+

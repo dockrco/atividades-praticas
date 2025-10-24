@@ -1,0 +1,88 @@
+/* ===== CSS focado apenas em acessibilidade ===== */
+
+/* FOCO VISÍVEL PARA QUEM NAVEGA COM O TECLADO*/
+a:focus,
+button:focus,
+input:focus,
+select:focus,
+textarea:focus {
+  outline: 3px solid #2ecc71; /* Verde visível */
+  outline-offset: 3px;
+}
+
+/* LINK "PULAR PARA O CONTEÚDO - VISÍVEL APENAS NO FOCO */
+.skip-link {
+  position: absolute;
+  top: -40px;
+  left: 10px;
+  background: #000;
+  color: #fff;
+  padding: 8px;
+  border-radius: 5px;
+  text-decoration: none;
+  z-index: 100;
+}
+
+.skip-link:focus {
+  top: 10px;
+}
+
+/* CONTRASTE MÍNIMO EM ELEMENTOS IMPORTANTES*/
+header,
+footer {
+  background-color: #222;
+  color: #fff;
+}
+
+/* TEXTO DENTRO DE BOTÕES OU LINKS LEGÍVEL*/
+.btn, button, a.btn {
+  font-size: 1rem;
+  color: #fff;
+  background-color: #005bbb;
+  border-radius: 4px;
+  padding: 6px 10px;
+  text-decoration: none;
+}
+
+.btn:focus, .btn:hover {
+  background-color: #004999;
+}
+
+/* GARANTIR ESPAÇAMENTO E LEGIBILIDADE MINIMA DO TEXTO */
+body {
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+  color: #222;
+  background-color: #fff;
+}
+
+/* ELEMENTOS INTERATIVOS COM CURSOS VISÍVEL*/
+button, a, input[type="submit"] {
+  cursor: pointer;
+}
+
+/* ===== Alto contraste ===== */
+body.alto-contraste {
+  background-color: #000000 !important;
+  color: #ffff00 !important;
+}
+
+body.alto-contraste a {
+  color: #00ffff !important;
+  text-decoration: underline !important;
+}
+
+body.alto-contraste header,
+body.alto-contraste footer,
+body.alto-contraste nav {
+  background-color: #000000 !important;
+  border: 2px solid #ffffff !important;
+}
+
+body.alto-contraste button {
+  background-color: #ffff00 !important;
+  color: #000000 !important;
+  border: 2px solid #000000 !important;
+}
+
+ 

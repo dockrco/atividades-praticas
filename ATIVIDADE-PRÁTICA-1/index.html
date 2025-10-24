@@ -8,19 +8,31 @@
 
 <!---ESTILO APENAS PARA MOSTRAR A SEMÂNTICA DO CÓDIGO E FACILITAR A VISUALIZAÇÃO-->
 <!-- ARQUIVOS JS E CSS DISPONÍVEIS APENAS NAS PRÓXIMAS FASES-->
-
+<style>
+* {margin: 0; padding: 0; box-sizing: border-box;}
+body {font-family: Arial, sans-serif, verdana; line-height: 1.5; background: #fff; color: #000; padding: 20px;}
+header {background: #0077b6; color: #fff; padding: 20px; text-align: center;}
+button {padding: 0.7rem;font-size: 1rem;border-radius: 5px;cursor: pointer;border: 1px solid #0077b6;background-color: #0077b6;color: #fff; }
+nav ul {list-style: none; display: flex; gap: 15px; flex-wrap: wrap;}
+nav a {color: #fff; text-decoration: none; font-weight:bold;}
+main {padding: 20px;}
+section {margin-bottom: 30px;}
+main {padding: 20px;}
+section {border: 1px solid #ccc;padding: 15px;margin-bottom: 20px;background-color: #f9f9f9;}
+footer {background-color: #0077b6;color: #fff;text-align: center;padding: 15px;margin-top: 20px;}
+input:focus,button:focus {outline: 3px solid #0066aa;outline-offset: 2px;}
+</style> 
 
 </head>
 <body>
-   <!-- MENU MOBILE -->
+        <!-- Botão do menu mobile -->
   <div class="menu-toggle" id="mobile-menu" aria-label="Abrir menu de navegação" role="button" tabindex="0">
     <span class="bar"></span>
     <span class="bar"></span>
     <span class="bar"></span>
   </div>
-  <!--  SKIP LINK -->
+  <!-- SKIP LINK -->
   <a href="#conteudo-principal" class="skip-link">Pular para o conteúdo principal</a>
-<!-- MENU PRINCIPAL -->
   <header>
       <!-- BOTÕES DE ACESSIBILIDADE -->
   <div class="acessibilidade-btns" role="region" aria-label="Ferramentas de acessibilidade">
@@ -28,7 +40,7 @@
     <button id="fonteBtn" aria-pressed="false"  title="Aumentar Fonte">A+</button>
   </div>
     <h1>Conecta ONG</h1>
-    <nav aria-label="Menu principal">
+    <nav aria-label="Menu principal" id="menu-principal" aria-label="Menu principal">
       <ul class="nav-list">
         <li><a href="index.html" aria-current="page">Início</a></li>
         <li><a href="projetos.html">Projetos</a></li>
@@ -104,28 +116,28 @@
       <p>Conheça algumas das organizações que estão transformando realidades pelo Brasil.</p>
       <div class="ongs-grid">
         <div class="card-ong">
-          <img src="assets/img/ong1.jpg" alt="Instituto Esperança, ONG de educação em São Paulo">
+          <img src="assets/img/ong1.jpg" alt="Instituto Esperança, ONG de educação em São Paulo" loading="lazy">
           <h3>Instituto Esperança</h3>
           <p><strong>Área:</strong> Educação | <strong>Local:</strong> São Paulo</p>
-          <a href="ong.html?id=1" class="btn">Ver Detalhes</a>
+          <a href="" class="btn">Ver Detalhes</a>
         </div>
         <div class="card-ong">
-          <img src="assets/img/ong2.jpg" alt="ONG Mãos Unidas, atua na área da saúde no Rio de Janeiro">
+          <img src="assets/img/ong2.jpg" alt="ONG Mãos Unidas, atua na área da saúde no Rio de Janeiro" loading="lazy" >
           <h3>ONG Mãos Unidas</h3>
           <p><strong>Área:</strong> Saúde | <strong>Local:</strong> Rio de Janeiro</p>
-          <a href="ong.html?id=2" class="btn">Ver Detalhes</a>
+          <a href="" class="btn">Ver Detalhes</a>
         </div>
         <div class="card-ong">
-          <img src="assets/img/ong3.jpg" alt="Instituto Vida Verde, foco em meio ambiente em Curitiba">
+          <img src="assets/img/ong3.jpg" alt="Instituto Vida Verde, foco em meio ambiente em Curitiba" loading="lazy">
           <h3>Instituto Vida Verde</h3>
           <p><strong>Área:</strong> Meio Ambiente | <strong>Local:</strong> Curitiba</p>
-          <a href="ong.html?id=3" class="btn">Ver Detalhes</a>
+          <a href="" class="btn">Ver Detalhes</a>
         </div>
         <div class="card-ong">
-          <img src="assets/img/ong4.jpg" alt="ONG Aprender e Crescer, promove inclusão social em Recife">
+          <img src="assets/img/ong4.jpg" alt="ONG Aprender e Crescer, promove inclusão social em Recife" loading="lazy" >
           <h3>ONG Aprender e Crescer</h3>
           <p><strong>Área:</strong> Inclusão Social | <strong>Local:</strong> Recife</p>
-          <a href="ong.html?id=4" class="btn">Ver Detalhes</a>
+          <a href="" class="btn">Ver Detalhes</a>
         </div>
       </div>
     </section>
@@ -188,35 +200,7 @@
     <!--RODAPÉ-->
   <footer>
     <p>&copy; 2025 Conecta ONG — Todos os direitos reservados. </p>
-  </footer>
-  <!-- SCRIPT -->
-<script>
-   //  ====== BOTÕES DE ACESSIBILIDADE ======
-    const contrasteBtn = document.getElementById('contrasteBtn');
-    const fonteBtn = document.getElementById('fonteBtn');
-
-    contrasteBtn.addEventListener('click', () => {
-      document.body.classList.toggle('alto-contraste');
-      contrasteBtn.setAttribute('aria-pressed', document.body.classList.contains('alto-contraste'));
-    });
-
-    fonteBtn.addEventListener('click', () => {
-      const tamanhoAtual = parseFloat(getComputedStyle(document.body).fontSize);
-      document.body.style.fontSize = (tamanhoAtual >= 20 ? 16 : tamanhoAtual + 2) + 'px';
-    });
-
-      // Atualiza estado para leitores de tela
-  this.setAttribute("aria-pressed", isAtivo);
-
-  // Salva a preferência do usuário (opcional)
-  localStorage.setItem("altoContraste", isAtivo);
-
-
-// Mantém a preferência salva
-if (localStorage.getItem("altoContraste") === "true") {
-  document.body.classList.add("alto-contraste");
-  document.getElementById("btnContraste").setAttribute("aria-pressed", "true");
-}
-</script>
+ </footer>
+<script src=""></script>
 </body>
 </html>

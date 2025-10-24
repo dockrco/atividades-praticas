@@ -1,0 +1,402 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #f8f8f8;
+  color: #333;
+  line-height: 1.5;
+}
+
+/* ===== SKIP LINK ===== */
+.skip-link {
+  position: absolute;
+  top: -100px;
+  left: 10px;
+  background-color: #0077b6;
+  color: #fff;
+  padding: 10px 15px;
+  border-radius: 5px;
+  text-decoration: none;
+  font-weight: bold;
+  z-index: 100;
+  transition: top 0.3s;
+}
+
+.skip-link:focus {
+  top: 10px;
+  outline: 3px solid #fff;
+}
+
+/* ===== BOTÕES DE ACESSIBILIDADE ===== */
+
+.acessibilidade-btns {
+  position: fixed;
+  top: 10px;
+  left: 10px;
+  display: flex;
+  gap: 5px;
+  z-index: 1000;
+}
+
+.acessibilidade-btns button {
+  background-color: #023e8a;
+  color: #fff;
+  border: none;
+  border-radius: 5px;
+  padding: 4px 8px;
+  font-size: 0.85rem;
+  cursor: pointer;
+  transition: background-color 0.2s ease, transform 0.2s ease;
+}
+
+.acessibilidade-btns button:hover,
+.acessibilidade-btns button:focus {
+  background-color: #007bff;
+  transform: scale(1.05);
+  outline: 2px solid #fff;
+  outline-offset: 2px;
+}
+
+
+/* ===== CABEÇALHO ===== */
+header {
+  background-color: #0077b6;
+  color: white;
+  padding: 20px;
+  text-align: center;
+}
+
+header h1 {
+  font-size: 28px;
+  margin-bottom: 10px;
+}
+
+/* ======== MENU BAR ======== */
+.menu-toggle {
+  display: none;
+  flex-direction: column;
+  cursor: pointer;
+  gap: 5px;
+}
+
+.menu-toggle .bar {
+  height: 3px;
+  width: 25px;
+  background-color: white;
+  border-radius: 2px;
+  -webkit-border-radius: 2px;
+  -moz-border-radius: 2px;
+  -ms-border-radius: 2px;
+  -o-border-radius: 2px;
+}
+
+nav ul.nav-list {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+nav ul.nav-list li a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+  padding: 6px 10px;
+  border-radius: 6px;
+  transition: background-color 0.3s;
+  -webkit-border-radius: 6px;
+  -moz-border-radius: 6px;
+  -ms-border-radius: 6px;
+  -o-border-radius: 6px;
+  -webkit-transition: background-color 0.3s;
+  -moz-transition: background-color 0.3s;
+  -ms-transition: background-color 0.3s;
+  -o-transition: background-color 0.3s;
+}
+
+nav ul.nav-list li a:hover,
+nav ul.nav-list li a.ativo {
+  background-color: #0096c7;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  padding: 6px 12px;
+  transition: 0.3s;
+}
+
+nav a:hover {
+  background-color: #0096c7;
+  border-radius: 5px;
+  -webkit-border-radius: 5px;
+  -moz-border-radius: 5px;
+  -ms-border-radius: 5px;
+  -o-border-radius: 5px;
+}
+
+/* ===== RESPONSIVIDADE MENU BAR ===== */
+@media (max-width: 768px) {
+  .menu-toggle {
+    display: flex;
+    position: absolute;
+    top: 20px;
+    right: 20px;
+  }
+
+  nav {
+    position: flex;
+    top: 60px;
+    left: 0;
+    width: 100%;
+    background-color: #0077b6;
+    overflow: hidden;
+    max-height: 0;
+    transition: max-height 0.3s ease-in-out;
+  }
+
+  nav ul.nav-list {
+    flex-direction: column;
+    text-align: center;
+    gap: 0;
+  }
+
+  nav ul.nav-list li {
+    border-bottom: 1px solid rgba(255,255,255,0.2);
+  }
+
+  nav ul.nav-list li a {
+    display: block;
+    padding: 12px 0;
+  }
+
+  nav.active {
+    max-height: 500px;
+  }
+}
+
+/*  ===== BOTÃO DE LOGIN =====  */
+.btn-login {
+  position: flex;
+  top: 20px;
+  right: 20px;
+  background-color: #023e8a;
+  color: white;
+  padding: 6px 12px;
+  border-radius: 6px;
+  text-decoration: none;
+  transition: background 0.3s;
+  font-weight: bold;
+}
+
+.btn-login:hover {
+  background: #0096c7;
+}
+
+@media (max-width: 768px) {
+  nav ul.nav-list li a {
+    display: block;
+    padding: 12px 0;
+  }
+}
+
+/* ======== INÍCIO ======== */
+.titulo-pagina {
+  text-align: center;
+  margin: 30px 10px;
+}
+
+.titulo-pagina h2 {
+  color: #023e8a;
+  margin-bottom: 8px;
+}
+
+.titulo-pagina p {
+  color: #555;
+}
+
+/* ======== CAMPANHAS DE DOAÇÃO ======== */
+.campanhas {
+  padding: 20px;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.campanhas h3 {
+  text-align: center;
+  color: #023e8a;
+  margin-bottom: 20px;
+}
+
+.campanha {
+  background-color: #f8f9fa;
+  border-radius: 10px;
+  padding: 15px;
+  margin-bottom: 20px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+  transition: transform 0.2s ease;
+}
+
+.campanha:hover {
+  transform: translateY(-3px);
+}
+
+.campanha h4 {
+  margin-bottom: 5px;
+  color: #0077b6;
+}
+
+.campanha p {
+  margin-bottom: 10px;
+  color: #333;
+}
+
+.progresso {
+  background-color: #ddd;
+  height: 12px;
+  border-radius: 6px;
+  overflow: hidden;
+  margin-bottom: 5px;
+}
+ 
+.progresso .barra {
+  background-color: #00b4d8;
+  height: 100%;
+  width: 0; /* começa vazia */
+  transition: width 0.2s ease;
+}
+
+
+.meta {
+  font-size: 0.9rem;
+  color: #555;
+}
+
+/* ======== FORMULÁRIO DE DOAÇÃO ======== */
+.formulario-doacao {
+  background-color: #e7f5ff;
+  padding: 20px;
+  max-width: 600px;
+  margin: 40px auto;
+  border-radius: 10px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.formulario-doacao h3 {
+  text-align: center;
+  color: #023e8a;
+  margin-bottom: 10px;
+}
+
+.formulario-doacao .mensagem-ajuda {
+  text-align: center;
+  color: #0077b6;
+  margin-bottom: 15px;
+  font-style: italic;
+}
+
+#aviso-login {
+  font-size: 14px;
+  text-align: center;
+}
+
+.formulario-doacao form {
+  display: flex;
+  flex-direction: column;
+}
+
+.formulario-doacao label {
+  margin-top: 10px;
+  font-weight: bold;
+  color: #333;
+}
+
+.formulario-doacao input,
+.formulario-doacao select {
+  padding: 8px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  margin-top: 5px;
+}
+
+.formulario-doacao .btn {
+  margin-top: 15px;
+  align-self: center;
+  background-color: #0077b6;
+}
+
+.formulario-doacao .btn:hover {
+  background-color: #0096c7;
+}
+
+/* ======== BOTÃO "DOAR AGORA" ======== */
+.btn {
+  display: inline-block;
+  background-color: #0077b6;
+  color: white;
+  padding: 8px 16px;
+  border-radius: 6px;
+  text-decoration: none;
+  cursor: pointer;
+  border: none;
+  transition: background 0.3s;
+}
+
+.btn:hover {
+  background-color: #0096c7;
+}
+
+/* ======== RODAPÉ ======== */
+footer {
+  text-align: center;
+  background-color: #0077b6;
+  color: white;
+  padding: 15px;
+  margin-top: 40px;
+}
+
+/* ======== RESPONSIVIDADE ======== */
+@media (max-width: 768px) {
+  nav ul {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .formulario-doacao,
+  .campanhas {
+    padding: 10px;
+  }
+
+  .formulario-doacao input,
+  .formulario-doacao select {
+    font-size: 0.95rem;
+  }
+}
+
+/* ======== MENSAGEM DE SUCESSO ======== */
+.mensagem-sucesso {
+  background-color: #d4edda;
+  color: #155724;
+  border: 1px solid #c3e6cb;
+  padding: 10px;
+  border-radius: 8px;
+  margin-top: 15px;
+  text-align: center;
+  font-weight: bold;
+  transition: opacity 0.5s ease;
+}
+
+/* ===== RESPONSIVIDADE DO BOTÃO DE LOGIN ===== */
+@media (max-width: 768px) {
+  .btn-login {
+    top: 15px;
+    right: 15px;
+    padding: 8px 14px;
+    font-size: 0.9rem;
+  }
+}

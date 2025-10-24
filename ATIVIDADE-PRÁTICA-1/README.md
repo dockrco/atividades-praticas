@@ -16,40 +16,39 @@ O sistema permite:
 ## 🧱 Estrutura do Projeto
 
 ```
-conecta-ong/
+ATIVIDADE-PRATICA-1/
 ├── assets/
-│   ├── images/          # Imagens otimizadas (galeria, banner, cards)
+│   ├── IMG/          # Imagens otimizadas (galeria, banner, cards)
 │   ├── videos/          # Vídeos institucionais e de projetos
 │   ├── audio/           # Depoimentos em áudio
-├── css/
-│   ├── style.css        # Estilos gerais e responsivos
-│   ├── projetos.css     # Estilo da página projetos
-│   ├── voluntarios.css  # Estilo da página voluntariado
-│   ├── doacoes.css      # Estilo da página doações
-│   ├── painel.css       # Estilo da página meu painel
-│   ├── galeria.css      # Estilo da página galeria
-│   ├── login.css        # Estilo da página login
-│   ├── cadastro.css     # Estilo da página cadastro
-│   └── acessibilidade.css # Alto contraste, aumento de fonte e foco visível
-├── js/
-│   ├── main.js          # Funcionalidades principais
-│   ├── projetos.js      # Funcionalidade básica
-│   ├── voluntariado.js  # Funcinalidade básica
-│   ├── doacoes.js       # Simulação de doação e animação das barras de progresso
-│   ├── painel.js         # Controle do painel administrativo e simulação de postagem de projetos e contagem
-│   ├── galeria.js       # Funcionalidade básica
-│   └── acessibilidade.js # Alternância de contraste e tamanho de fonte
-│   
 ├── index.html           # Página inicial
-├── sobre.html           # Sobre a ONG
 ├── projetos.html        # Projetos sociais
-├── voluntariado.html    # Cadastro de voluntários
+├── voluntariado.html    # Cadastro de voluntários e opções de voluntariado disponíveis
 ├── doacoes.html         # Página de doações
 ├── galeria.html         # Galeria multimídia pública
 ├── painel.html          # Painel administrativo
 ├── login.html           # Login acessível
 ├── cadastro.html        # Cadastro de usuário e administrador
 └── README.md            # Este documento
+ATIVIDADE-PRATICA-2/
+├── css/
+│   ├── style.css        # Estilos gerais e responsivos
+│   ├── projetos.css     # Estilo da página projetos
+│   ├── voluntariado.css  # Estilo da página voluntariado
+│   ├── doacoes.css      # Estilo da página doações
+│   ├── painel.css       # Estilo da página meu painel
+│   ├── galeria.css      # Estilo da página galeria
+│   ├── login.css        # Estilo da página login
+│   ├── cadastro.css     # Estilo da página cadastro
+│   └── acessibilidade.css # Alto contraste, aumento de fonte e foco visível
+ATIVIDADE-PRATICA-3/
+├── js/
+│   ├── index.js          # Funcionalidades principais
+│   ├── projetos.js      # Funcionalidade básica
+│   ├── voluntariado.js  # Funcinalidade básica
+│   ├── doacoes.js       # Simulação de doação e animação das    barras de progresso
+│   ├── painel.js         # Controle do painel administrativo e simulação de postagem de projetos e contagem
+│   └── galeria.js       # Funcionalidade básica
 ```
 
 ---
@@ -134,7 +133,7 @@ Implementado em todas as imagens, vídeos e áudios para otimização de perform
 
 ## 👨‍💻 Autor
 **Desenvolvido por:**  
-🧠 *Projeto Conecta ONG* — uma iniciativa acadêmica de desenvolvimento front-end com propósito social.  
+🧠 *Projeto Conecta ONG* — Trabalho acadêmico desenvolvido com propósito social.  
 
 💻 Tecnologias aplicadas: HTML5, CSS3, JavaScript.  
 📅 Ano de desenvolvimento: **2025**.  

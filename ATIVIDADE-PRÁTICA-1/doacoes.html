@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Doações | Conecta ONG</title>
+  <link rel="stylesheet" href="">
+
+<!---ESTILO APENAS PARA MOSTRAR A SEMÂNTICA DO CÓDIGO E FACILITAR A VISUALIZAÇÃO-->
+
+  <!-- ARQUIVOS JS E CSS DISPONÍVEIS APENAS NAS PRÓXIMAS FASES-->
+<style>
+* {margin: 0; padding: 0; box-sizing: border-box;}
+    body {font-family: Arial, sans-serif, verdana; line-height: 1.5; background: #fff; color: #000; padding: 20px;}
+    header {background: #0077b6; color: #fff; padding: 20px; text-align: center;}
+     button {padding: 0.7rem;font-size: 1rem;border-radius: 5px;cursor: pointer;border: 1px solid #0077b6;background-color: #0077b6;color: #fff; }
+    nav ul {list-style: none; display: flex; gap: 15px; flex-wrap: wrap;}
+    nav a {color: #fff; text-decoration: none; font-weight:bold;}
+    main {padding: 20px;}
+    section {margin-bottom: 30px;}
+section {border: 1px solid #ccc;padding: 15px;margin-bottom: 20px;background-color: #f9f9f9;}
+footer {background: #0077b6;color: #fff;text-align: center;padding: 10px;}
+.btn {display: inline-block; padding: 6px 12px; background-color: #005bbb; color: #fff; border-radius: 4px; text-decoration: none;}
+.btn:focus, .btn:hover {background-color: #004999;}
+input:focus,button:focus {outline: 3px solid #0066aa;outline-offset: 2px;}
+</style>
+</head>
+<body>
+ <!-- BOTÕES DE ACESSIBILIDADE -->
+    <div class="acessibilidade-btns" role="region" aria-label="Ferramentas de acessibilidade">
+    <button id="contrasteBtn" aria-pressed="false"  title="Ativar alto contraste">🌓</button>
+    <button id="fonteBtn" aria-pressed="false"  title="Aumentar Fonte">A+</button>
+  </div>
+   <!-- SKIP LINK -->
+  <a href="#conteudo-principal" class="skip-link">Pular para o conteúdo principal</a>
+<!-- MENU PRINCIPAL -->
+  <header>
+    <h1>Conecta ONG</h1>
+      <div class="menu-toggle" id="mobile-menu">
+    <span class="bar"></span>
+    <span class="bar"></span>
+    <span class="bar"></span>
+  </div>
+    <nav>
+      <ul class="nav-list">
+      <li><a href="index.html">Início</a></li>
+      <li><a href="projetos.html">Projetos</a></li>
+      <li><a href="voluntarios.html">Voluntariado</a></li>
+      <li><a href="doacoes.html">Doações</a></li>
+      <li><a href="painel.html">Meu Painel</a></li>
+      <li><a href="galeria.html">Galeria</a></li>
+      <li><a href="login.html" class="btn-login">Login</a></li>
+    </ul>
+    </nav>
+  </header>
+ <!-- CONTEÚDO PRINCIPAL -->
+  <main>
+    <section class="titulo-pagina">
+      <h2>Faça a Diferença com sua Doação</h2>
+      <p>Sua contribuição ajuda ONGs e projetos sociais a continuarem transformando vidas.</p>
+    </section>
+   <!-- CAMPANHAS DE DOAÇÃO -->
+    <section class="campanhas">
+      <h3>Campanhas em andamento</h3>
+
+      <div class="campanha">
+        <h4>Alimenta Esperança</h4>
+        <p>Ajude famílias em situação de vulnerabilidade com cestas básicas e alimentos frescos.</p>
+        <div class="progresso">
+          <div class="barra" data-progresso="65"></div>
+        </div>
+        <span class="meta">65% da meta alcançada</span>
+      </div>
+
+      <div class="campanha">
+        <h4>Educar para o Futuro</h4>
+        <p>Contribua para a compra de materiais escolares e apoio a professores voluntários.</p>
+        <div class="progresso">
+          <div class="barra" data-progresso="45"></div>
+        </div>
+        <span class="meta">45% da meta alcançada</span>
+      </div>
+
+      <div class="campanha">
+        <h4>Saúde na Comunidade</h4>
+        <p>Ajude a financiar campanhas de vacinação e consultas médicas em regiões carentes.</p>
+        <div class="progresso">
+          <div class="barra" data-progresso="80"></div>
+        </div>
+        <span class="meta">80% da meta alcançada</span>
+      </div>
+    </section>
+     <!-- FORMULÁRIO DE DOAÇÃO -->
+    <section class="formulario-doacao">
+      <h3>Contribua Agora</h3>
+      <p class="mensagem-ajuda">Toda doação, independente do valor, faz diferença para quem mais precisa.</p>
+
+      <form id="form-doacao">
+        <label for="nome">Nome completo:</label>
+        <input type="text" id="nome" name="nome" required>
+
+        <label for="email">Email:</label>
+        <input type="email" id="email" name="email" required>
+
+        <label for="valor">Valor da doação (R$):</label>
+        <input type="number" id="valor" name="valor" min="1" required>
+
+        <label for="campanha">Escolha uma campanha:</label>
+        <select id="campanha" name="campanha" required>
+          <option value="">Selecione uma</option>
+          <option value="alimenta-esperanca">Alimenta Esperança</option>
+          <option value="educar-para-o-futuro">Educar para o Futuro</option>
+          <option value="saude-na-comunidade">Saúde na Comunidade</option>
+        </select>
+
+        <button type="submit" class="btn">Doar agora</button>
+      </form>
+
+      <!-- MENSAGEM DE AGRADECIMENTO -->
+      <div id="mensagem-sucesso" class="mensagem-sucesso" style="display:none;">
+        Obrigado (a) pela sua contribuição! Sua doação faz a diferença.
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 Conecta ONG — Todos os direitos reservados.</p>
+  </footer> 
+<script src=""></script>
+</body>
+</html>

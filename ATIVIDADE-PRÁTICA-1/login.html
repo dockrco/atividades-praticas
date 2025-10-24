@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login | Conecta ONG</title>
+  <link rel="stylesheet" href="">
+ 
+  <!---ESTILO APENAS PARA MOSTRAR A SEMÂNTICA DO CÓDIGO E FACILITAR A VISUALIZAÇÃO-->
+
+  <!-- ARQUIVOS JS E CSS DISPONÍVEIS APENAS NAS PRÓXIMAS FASES-->
+<style>
+* {margin: 0; padding: 0; box-sizing: border-box;}
+body {font-family: Arial, sans-serif, verdana; line-height: 1.5; background: #fff; color: #000; padding: 20px;}
+header {background: #0077b6; color: #fff; padding: 20px; text-align: center;}
+button {padding: 0.7rem;font-size: 1rem;border-radius: 5px;cursor: pointer;border: 1px solid #0077b6;background-color: #0077b6;color: #fff; }
+nav ul {list-style: none; display: flex; gap: 15px; flex-wrap: wrap;}
+nav a {color: #fff; text-decoration: none; font-weight:bold;}
+main {padding: 20px;}
+section {margin-bottom: 30px;}
+main {padding: 20px;}
+section {border: 1px solid #ccc;padding: 15px;margin-bottom: 20px;background-color: #f9f9f9;}
+footer {background-color: #0077b6;color: #fff;text-align: center;padding: 15px;margin-top: 20px;}
+input:focus,button:focus {outline: 3px solid #0066aa;outline-offset: 2px;}
+  </style> 
+</head>
+<body>
+  <!--  SKIP LINK -->
+  <a href="#conteudo-principal" class="skip-link">Pular para o conteúdo principal</a>
+ <!--MENU PRINCIPAL-->
+ <div class="acessibilidade-btns" role="region" aria-label="Ferramentas de acessibilidade">
+    <button id="contrasteBtn" aria-pressed="false"  title="Ativar alto contraste">🌓</button>
+    <button id="fonteBtn" aria-pressed="false"  title="Aumentar Fonte">A+</button>
+  </div>
+  <header>
+    <h2> <a href="index.html">Conecta ONG</a></h2>
+  </header>
+ <!--CONTEÚDO PRINCIPAL-->
+  <main>
+    <h1 id="tituloLogin">Acesse sua conta</h1>
+    <form id="formLogin">
+      <label for="usuario">Usuário</label>
+      <input type="text" id="usuario" name="usuario" placeholder="Digite seu usuário" required aria-required="true">
+
+      <label for="senha">Senha</label>
+      <input type="password" id="senha" name="senha" placeholder="Digite sua senha" required aria-required="true">
+
+      <button type="submit" aria-label="Entrar na conta">Entrar</button>
+    </form>
+
+    <p class="mensagem" role="alert" aria-live="assertive"></p>
+  <!--SEÇÃO DE AJUDA-->
+    <div class="acesso">
+      <p>Ainda não tem conta? <a href="cadastro.html">Cadastre-se</a></p>
+        <p>Tem uma conta administrativa? <a href="loginAdmin.html">Clique aqui</a></p>
+      <p><a href="recuperar-senha.html">Esqueci minha senha</a></p>
+    </div>
+  </main>
+ <!--RODAPÉ-->
+  <footer>
+    <p>&copy; 2025 Conecta ONG — Todos os direitos reservados.</p>
+</footer>
+<script src=""></script>
+</body>
+</html>
